@@ -51,6 +51,7 @@ $$
 \frac{\Gamma \vdash e_{1}:\tau_{1} \quad \Gamma ,x:\tau_{1} \vdash e_{2}:\tau}{\Gamma \vdash \text{let}\; x = e_{1} \text{in}\; e_{2}:\tau} 
 \end{gathered}
 $$
+
 If $e_{1}$ is of type $\tau_{1}$, and we assigned it to $x$, then isn't it obvious that $x$ is also of type $\tau_{1}$? 
 
 This is right, because once we establish that $e_{1}$ has type $\tau_{1}$, we know that the variable $x$, which is bound to $e_{1}$, also has type $\tau_{1}$. Since we have discovered this new fact, we extend the context with $x:\tau_{1}$ so that we can use this information when determining the type of $e_{2}$, where $x$ may be used.
